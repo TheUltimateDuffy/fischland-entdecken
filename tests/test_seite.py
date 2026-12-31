@@ -70,6 +70,13 @@ with sync_playwright() as p:
         s.locator('#v [data-go=str]:visible').first.click()
         s.click('[data-sf=m]')
         pruefe(s.locator('.ak').count() >= 10, 'Strandkorbvermieter fehlen')
+        s.click('[data-sf=""]')
+        pruefe(s.locator('.sc').count() == 10, 'Strände fehlen')
+        for i in range(10):
+            s.locator('.sc').nth(i).click()
+            pruefe('Navigieren' in s.inner_text('#v'), f'Strand {i} ist leer')
+            gleich_breit(f'Strand {i}')
+            s.locator('[data-back]:visible').first.click()
         oeffne('cal')
         pruefe('Beispiel' in s.inner_text('#v') or s.locator('.tr').count() > 0, 'Keine Termine')
         c.close()
