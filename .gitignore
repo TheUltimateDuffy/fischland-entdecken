@@ -1,0 +1,17 @@
+# Eigene Angaben und Geheimnisse
+betreiber.json
+*.jks
+*.keystore
+passwort*.txt
+
+# Wird gebaut
+gebaut/
+wordpress-plugin/fischland-entdecken/start/
+wordpress-plugin/fischland-entdecken/app/*.apk
+android/assets/
+android/gen/
+android/o/
+
+__pycache__/
+*.pyc
+.DS_Store

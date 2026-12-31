@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="name">Fischland entdecken</string>
+    <color name="blau">#0f5673</color>
+    <color name="logo">#0d3a50</color>
+    <style name="App" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@drawable/start</item>
+        <item name="android:statusBarColor">@color/blau</item>
+        <item name="android:navigationBarColor">@color/blau</item>
+        <item name="android:colorPrimary">@color/blau</item>
+        <item name="android:colorAccent">@color/blau</item>
+    </style>
+</resources>

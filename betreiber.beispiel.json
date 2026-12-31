@@ -1,0 +1,10 @@
+{
+  "NAME": "Vorname Nachname",
+  "STRASSE": "Musterstraße 1",
+  "ORT": "12345 Musterstadt",
+  "WOHNORT": "Musterstadt",
+  "TELEFON": "01234 567890",
+  "TELLINK": "+491234567890",
+  "MAIL": "info@example.org",
+  "HOSTER": "Musterhoster GmbH in Musterstadt"
+}

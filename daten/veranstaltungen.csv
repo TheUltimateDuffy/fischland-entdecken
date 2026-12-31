@@ -1,0 +1,5 @@
+Datum,Beginn,Ort,Veranstaltung,Meine Beschreibung,Status,Bis,Spielort,Hinweis,Quelle
+2027-07-02,19:30,Zingst,Beispielkonzert am Hafen,Erfundenes Beispiel,,,Hafen,Eintritt frei,https://example.org/konzert
+2027-07-03,11:00,Born,Beispiel-Hafenfest,Erfundenes Beispiel,,2027-07-04,Hafen,,https://example.org/fest
+2027-07-04,09:00,Ribnitz-Damgarten,Beispiel-Flohmarkt,Erfundenes Beispiel,,,Marktplatz,,https://example.org/flohmarkt
+2027-08-14,20:00,Ahrenshoop,Beispiellesung,Erfundenes Beispiel,,,,,https://example.org/lesung
