@@ -10,7 +10,7 @@ b=W+'betreiber.json'
 if not os.path.isfile(b):
     b=W+'betreiber.beispiel.json';print('Hinweis: betreiber.json fehlt, es stehen Beispielangaben im Impressum.')
 BETREIBER=json.load(open(b,encoding='utf-8'))
-VER='2.76'  # Stand der Seite, unabhaengig vom Plugin
+VER='2.77'  # Stand der Seite, unabhaengig vom Plugin
 t=open(W+'webseite/vorlage.html',encoding='utf-8').read()
 def r(a,b,n=1):
     global t
